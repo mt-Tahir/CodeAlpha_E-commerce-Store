@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Orders — ShopNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container nav">
+
+            <a href="index.html" class="logo">
+            
+                <img src="images/shopnest-logo.png" alt="ShopNest" class="shopnest-logo">
+            
+            </a>
+
+
+            <nav class="nav-links">
+
+                <a href="index.html" class="nav-item">
+                    Home
+                </a>
+
+                <a href="index.html#products" class="nav-item">
+                    Products
+                </a>
+
+                <a href="orders.html" class="nav-item active">
+                    My Orders
+                </a>
+
+                <a href="cart.html" class="cart-link">
+
+                    🛒 Cart
+
+                    <span id="cartCount" class="cart-count">
+                        0
+                    </span>
+
+                </a>
+
+                <button id="logoutButton" class="logout-button" type="button">
+                    Logout
+                </button>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main class="orders-page">
+
+        <div class="container">
+
+            <div class="orders-header">
+
+                <div>
+
+                    <span class="section-kicker">
+                        ACCOUNT
+                    </span>
+
+                    <h1>
+                        My Orders
+                    </h1>
+
+                    <p id="welcomeUser">
+                        Loading your account...
+                    </p>
+
+                </div>
+
+
+                <a href="index.html#products" class="continue-shopping">
+                    ← Continue Shopping
+                </a>
+
+            </div>
+
+
+            <div class="orders-stats">
+
+                <div class="order-stat">
+
+                    <span class="order-stat-icon">
+                        📦
+                    </span>
+
+                    <div>
+
+                        <small>
+                            TOTAL ORDERS
+                        </small>
+
+                        <strong id="totalOrders">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="order-stat">
+
+                    <span class="order-stat-icon">
+                        🕐
+                    </span>
+
+                    <div>
+
+                        <small>
+                            LATEST STATUS
+                        </small>
+
+                        <strong id="latestStatus">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <section id="ordersContainer" class="orders-container">
+
+                <div class="orders-loading">
+
+                    <div class="orders-spinner"></div>
+
+                    <span>
+                        Loading your orders...
+                    </span>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <footer class="footer-pro">
+
+        <div class="container footer-bottom">
+
+            <span>
+                © 2026 ShopNest. All rights reserved.
+            </span>
+
+            <span>
+                Secure online shopping
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/orders.js"></script>
+
+</body>
+
+</html>

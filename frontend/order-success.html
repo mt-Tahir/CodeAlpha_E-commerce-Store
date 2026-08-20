@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Order Successful - ShopNest</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+</head>
+
+<body>
+
+  <header class="header">
+
+    <div class="container nav">
+
+      <a href="index.html" class="logo">
+        ShopNest
+      </a>
+
+      <nav class="nav-links">
+
+        <a href="index.html">
+          Home
+        </a>
+
+        <a href="cart.html">
+          Cart
+        </a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <main class="success-page">
+
+    <div class="success-card">
+
+      <div class="success-icon">
+        ✓
+      </div>
+
+      <span class="section-label">
+        ORDER CONFIRMED
+      </span>
+
+      <h1>
+        Thank You!
+      </h1>
+
+      <p>
+        Your order has been placed successfully.
+      </p>
+
+
+      <div id="orderInformation" class="order-information"></div>
+
+
+      <div class="success-actions">
+
+        <a href="index.html" class="hero-button">
+          Continue Shopping
+        </a>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <footer class="footer">
+
+    <div class="container">
+
+      <h3>ShopNest</h3>
+
+      <p>
+        Your simple online shopping store.
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <script>
+
+    const orderInformation =
+      document.getElementById(
+        "orderInformation"
+      );
+
+    const lastOrder =
+      JSON.parse(
+        localStorage.getItem(
+          "lastOrder"
+        )
+      );
+
+
+    if (lastOrder) {
+
+      orderInformation.innerHTML = `
+
+        <div>
+            <span>Order ID</span>
+
+            <strong>
+                #${lastOrder.orderId}
+            </strong>
+        </div>
+
+        <div>
+            <span>Total Paid</span>
+
+            <strong>
+                Rs.
+                ${Number(
+        lastOrder.totalAmount
+      ).toLocaleString()}
+            </strong>
+        </div>
+
+        <div>
+            <span>Status</span>
+
+            <strong>
+                Pending
+            </strong>
+        </div>
+
+    `;
+
+    } else {
+
+      orderInformation.innerHTML = `
+        <p>
+            Order information is unavailable.
+        </p>
+    `;
+    }
+
+  </script>
+
+</body>
+
+</html>

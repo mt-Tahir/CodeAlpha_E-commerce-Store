@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Create Account - ShopNest</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+
+<body>
+
+  <header class="header">
+
+    <div class="container nav">
+
+      <a href="index.html" class="logo">
+        <img src="images/shopnest-logo.png" alt="ShopNest" class="shopnest-logo">
+      </a>
+
+      <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="login.html">Login</a>
+
+        <a href="register.html">Register</a>
+
+        <a href="cart.html" class="cart-link">
+          🛒 Cart
+          <span id="cartCount">0</span>
+        </a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <main class="auth-page">
+
+    <div class="auth-card">
+
+      <div class="auth-header">
+
+        <span class="section-label">
+          SHOPNEST ACCOUNT
+        </span>
+
+        <h1>Create Account</h1>
+
+        <p>
+          Create your account to place orders.
+        </p>
+
+      </div>
+
+
+      <form id="registerForm">
+
+        <div class="form-group">
+
+          <label for="name">
+            Full Name
+          </label>
+
+          <input type="text" id="name" placeholder="Enter your name" required>
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="email">
+            Email Address
+          </label>
+
+          <input type="email" id="email" placeholder="Enter your email" required>
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="password">
+            Password
+          </label>
+
+          <input type="password" id="password" placeholder="Minimum 6 characters" required>
+
+        </div>
+
+
+        <div id="registerMessage" class="form-message"></div>
+
+
+        <button type="submit" class="auth-button" id="registerButton">
+          Create Account
+        </button>
+
+      </form>
+
+
+      <p class="auth-footer">
+
+        Already have an account?
+
+        <a href="login.html">
+          Login
+        </a>
+
+      </p>
+
+    </div>
+
+  </main>
+
+
+  <script src="js/register.js"></script>
+
+</body>
+
+</html>

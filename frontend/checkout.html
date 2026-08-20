@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Checkout — ShopNest</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header class="header">
+
+    <div class="container nav">
+
+      <a href="index.html" class="logo">
+      
+        <img src="images/shopnest-logo.png" alt="ShopNest" class="shopnest-logo">
+      
+      </a>
+
+
+      <nav class="nav-links">
+
+        <a href="index.html" class="nav-item">
+          Home
+        </a>
+
+        <a href="index.html#products" class="nav-item">
+          Products
+        </a>
+
+        <a href="orders.html" class="nav-item">
+          My Orders
+        </a>
+
+        <a href="cart.html" class="cart-link">
+
+          🛒
+
+          Cart
+
+          <span id="cartCount" class="cart-count">
+            0
+          </span>
+
+        </a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <!-- Checkout -->
+
+  <main class="checkout-page">
+
+    <div class="container">
+
+      <div class="checkout-header">
+
+        <span class="section-kicker">
+          SECURE CHECKOUT
+        </span>
+
+        <h1>
+          Complete Your Order
+        </h1>
+
+        <p>
+          Enter your shipping information
+          and review your order.
+        </p>
+
+      </div>
+
+
+      <div class="checkout-layout">
+
+
+        <!-- =================================
+                 SHIPPING FORM
+            ================================== -->
+
+        <section class="checkout-form-card">
+
+          <div class="checkout-card-heading">
+
+            <div class="checkout-step">
+              1
+            </div>
+
+            <div>
+
+              <h2>
+                Shipping Information
+              </h2>
+
+              <p>
+                Where should we deliver
+                your order?
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <form id="checkoutForm" novalidate>
+
+
+            <div class="form-group">
+
+              <label for="fullName">
+                Full Name
+              </label>
+
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" autocomplete="name"
+                required>
+
+            </div>
+
+
+            <div class="form-group">
+
+              <label for="phone">
+                Phone Number
+              </label>
+
+              <input type="tel" id="phone" name="phone" placeholder="03XX XXXXXXX" autocomplete="tel" required>
+
+            </div>
+
+
+            <div class="form-group">
+
+              <label for="address">
+                Shipping Address
+              </label>
+
+              <textarea id="address" name="address" rows="4" placeholder="House number, street, area, city..."
+                autocomplete="street-address" required></textarea>
+
+            </div>
+
+
+            <div id="checkoutError" class="checkout-error" role="alert"></div>
+
+
+            <button type="submit" class="place-order-button">
+
+              <span>
+                🔒
+              </span>
+
+              Place Order
+
+              <span>
+                →
+              </span>
+
+            </button>
+
+
+            <div class="checkout-security">
+
+              <span>
+                🔐
+              </span>
+
+              <p>
+                Your information is securely
+                processed and used only for
+                order delivery.
+              </p>
+
+            </div>
+
+          </form>
+
+        </section>
+
+
+        <!-- =================================
+                 ORDER SUMMARY
+            ================================== -->
+
+        <aside id="checkoutSummary" class="checkout-summary-card">
+
+          <div class="summary-loading">
+            Loading order...
+          </div>
+
+        </aside>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <script src="js/checkout.js"></script>
+
+</body>
+
+</html>
